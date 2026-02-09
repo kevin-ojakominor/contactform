@@ -1,0 +1,171 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    text-decoration: none;
+}
+body {
+    color: #ffffff;
+    background-color: #000000;
+    font-family: 'Raleway', sans-serif;
+    
+}
+.logo-center  {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+}
+section {
+    padding: 20px;
+}
+
+.container-bytwo {
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+    gap: 10px;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.contactus-text::selection {
+    color: #00008A;
+    background: #ffffff;
+}
+.contactus-text h1 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+    margin-bottom: 15px;
+}
+.contactus-text p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+/* Work on this later */
+.contact-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: 'Giest', sans-serif;
+    cursor: pointer;
+}
+.contact-rows .row1 {
+    border: 1px solid #333;
+    border-radius: 20px;
+    padding: 16px;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+}
+.contact-rows .row1-svg {
+    color: #417DE3;
+    background: #DBE9FF;
+    padding: 10px;
+    border-radius: 10px;
+}
+.row1 h5 {
+    font-size: 16px;
+    line-height: 1.2;
+}
+.row1 span {
+    font-size: 13px;
+}
+.row1 .row2-color {
+    background: #DCFCE7;
+    color: green;
+}
+.row1 .row3-color {
+    background: #F3E7FF;
+    color: #9264FF;
+}
+.row1 .row4-color {
+    background: #FFF0EC;
+    color: #EBA97C;
+}
+/* Hover effect on each of the box when hovered */
+.contact-rows .row1:hover {
+    border: 1px solid #00008A;
+    transition: 0.1s ease;
+}
+
+
+#form {
+    border: 1px solid #333;
+    background: transparent;
+    padding: 50px;
+    border-radius: 10px;
+    font-size: 17px;
+    width: 500px;
+}
+#form button {
+    width: 100%;
+    border: none;
+    background: white;
+    color: black;
+    padding: 13px;
+    border-radius: 15px;
+    font-weight: 500;
+    display: block;
+    margin-top: 15px;
+}
+#form button:hover {
+    background: #F3F4F6;
+    transition: all 0.1s;
+}
+.input-control {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.input-control input {
+    width: 100%;
+    border: 1px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    background: #000000;
+    color: #ffffff;
+    outline: none;
+}
+/* To reduce the placeholder text */
+.input-control ::placeholder {
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.input-control.success input {
+    border-color: green;
+}
+.input-control.error input {
+    border-color: red;
+}
+
+/* For the error message under each field */
+.input-control .error {
+    font-size: 12px;
+    height: 15px;
+    color: red;
+    letter-spacing: 0.5px;
+}
+.names {
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    user-select: none;
+}
+
+.illustration-img {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+@media (max-width: 991px) {
+    .illustration-img {
+        display: none;
+    }
+}
